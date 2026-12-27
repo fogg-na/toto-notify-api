@@ -1,0 +1,15 @@
+{
+  "name": "notify-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fictional notification service",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "axios": "1.6.0",
+    "express": "4.22.3"
+  }
+}
